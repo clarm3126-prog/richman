@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-10-30",
-   "ig_id": "17885913042626222",
-   "images": [
-    "assets/cards/2026-10-30-screener.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "screener",
-   "source": "auto",
-   "threads_id": "17915211930542680"
-  },
-  {
    "date": "2026-11-02",
    "kind": "us_brief",
    "source": "brief",
@@ -463,6 +452,12 @@
    "kind": "lesson",
    "source": "manual",
    "threads_id": "17998115394057739"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18026392538940689"
   }
  ],
  "queue_done": [
