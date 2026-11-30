@@ -3,21 +3,6 @@
   {
    "checked": "2026-11-30",
    "date": "2026-11-02",
-   "kind": "us_brief",
-   "media_id": "18147617707579002",
-   "metrics": {
-    "likes": 1,
-    "quotes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "shares": 0,
-    "views": 14
-   },
-   "platform": "threads"
-  },
-  {
-   "checked": "2026-11-30",
-   "date": "2026-11-02",
    "kind": "kr_close",
    "media_id": "18080671886414148",
    "metrics": {
@@ -1047,7 +1032,7 @@
     "replies": 1,
     "reposts": 0,
     "shares": 0,
-    "views": 25
+    "views": 26
    },
    "platform": "threads"
   },
@@ -1169,7 +1154,7 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 10
+    "views": 14
    },
    "platform": "threads"
   },
@@ -1188,6 +1173,36 @@
     "views": 0
    },
    "platform": "instagram"
+  },
+  {
+   "checked": "2026-11-30",
+   "date": "2026-11-30",
+   "kind": "us_brief",
+   "media_id": "18026392538940689",
+   "metrics": {
+    "likes": 0,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0,
+    "views": 2
+   },
+   "platform": "threads"
+  },
+  {
+   "checked": "2026-11-30",
+   "date": "2026-11-30",
+   "kind": "kr_close",
+   "media_id": "18123980497815272",
+   "metrics": {
+    "likes": 0,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0,
+    "views": 0
+   },
+   "platform": "threads"
   }
  ],
  "updated": "2026-11-30"
