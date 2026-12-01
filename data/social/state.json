@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-03",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "18417966682086100"
-  },
-  {
-   "date": "2026-11-03",
    "ig_id": "17945362335380596",
    "images": [
     "assets/cards/2026-11-03-momentum.jpg",
@@ -458,6 +452,17 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18130883801313131"
+  },
+  {
+   "date": "2026-12-01",
+   "ig_id": "18130956671316106",
+   "images": [
+    "assets/cards/stop-levels.jpg",
+    "assets/cards/about.jpg"
+   ],
+   "kind": "lesson",
+   "source": "manual",
+   "threads_id": "18103426718451365"
   }
  ],
  "queue_done": [
@@ -482,6 +487,7 @@
   "8b571fd139b4",
   "b03649f97989",
   "eefd70b7083f",
-  "bfb8890f5337"
+  "bfb8890f5337",
+  "2dcd0dbf6347"
  ]
 }
