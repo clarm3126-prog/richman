@@ -1,1 +1,1 @@
-{"trading_day":"20261203","intraday":[],"close":[],"updated":"2026-12-03 12:43:20 KST"}
+{"trading_day":"20261203","intraday":[],"close":[{"code":"054950","name":"제이브이엠","market":"KOSDAQ","price":27600,"change":0.91,"ath":27600.0,"ath_date":"20251204","is_all_time":false,"base_days":364,"volume":67404,"vol_ratio":2.62,"supply_demand":false}],"updated":"2026-12-03 17:10:41 KST"}
