@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-06",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "17913389385604223"
-  },
-  {
-   "date": "2026-11-06",
    "ig_id": "18108139205246392",
    "images": [
     "assets/cards/2026-11-06-momentum.jpg",
@@ -463,6 +457,12 @@
    "kind": "us_brief",
    "source": "brief",
    "threads_id": "18121609030795406"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "kr_close",
+   "source": "brief",
+   "threads_id": "18224239120346500"
   }
  ],
  "queue_done": [
