@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-06",
-   "ig_id": "18108139205246392",
-   "images": [
-    "assets/cards/2026-11-06-momentum.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "momentum",
-   "source": "auto",
-   "threads_id": "17912700687311063"
-  },
-  {
    "date": "2026-11-09",
    "kind": "us_brief",
    "source": "brief",
@@ -463,6 +452,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18224239120346500"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "lesson",
+   "source": "manual",
+   "threads_id": "18142054039735460"
   }
  ],
  "queue_done": [
@@ -490,6 +485,7 @@
   "bfb8890f5337",
   "2dcd0dbf6347",
   "e38308741300",
-  "e73a1793d843"
+  "e73a1793d843",
+  "77be9bbf4327"
  ]
 }
