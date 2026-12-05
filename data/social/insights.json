@@ -1,22 +1,7 @@
 {
  "posts": [
   {
-   "checked": "2026-12-05",
-   "date": "2026-11-09",
-   "kind": "us_brief",
-   "media_id": "18109558670527146",
-   "metrics": {
-    "likes": 0,
-    "quotes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "shares": 0,
-    "views": 7
-   },
-   "platform": "threads"
-  },
-  {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-09",
    "kind": "kr_close",
    "media_id": "18119134361088155",
@@ -31,7 +16,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-09",
    "kind": "momentum",
    "media_id": "18143837173717596",
@@ -46,7 +31,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-09",
    "kind": "momentum",
    "media_id": "18155709025528059",
@@ -62,7 +47,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-10",
    "kind": "us_brief",
    "media_id": "17973279114196492",
@@ -77,7 +62,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-10",
    "kind": "theme",
    "media_id": "17885787516629044",
@@ -92,7 +77,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-10",
    "kind": "theme",
    "media_id": "18139344778630402",
@@ -108,7 +93,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-11",
    "kind": "us_brief",
    "media_id": "18109717577294947",
@@ -123,7 +108,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-11",
    "kind": "kr_close",
    "media_id": "18120908957468814",
@@ -138,7 +123,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-11",
    "kind": "screener",
    "media_id": "17911924377665833",
@@ -153,7 +138,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-11",
    "kind": "screener",
    "media_id": "18134904655745893",
@@ -169,7 +154,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-12",
    "kind": "us_brief",
    "media_id": "18347259091283411",
@@ -184,12 +169,12 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-12",
    "kind": "kr_close",
    "media_id": "17946014094374063",
    "metrics": {
-    "likes": 1,
+    "likes": 0,
     "quotes": 0,
     "replies": 1,
     "reposts": 0,
@@ -199,7 +184,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-12",
    "kind": "momentum",
    "media_id": "18191279134413136",
@@ -214,7 +199,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-12",
    "kind": "momentum",
    "media_id": "17925120810221171",
@@ -230,7 +215,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-13",
    "kind": "us_brief",
    "media_id": "18599238301066041",
@@ -245,7 +230,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-13",
    "kind": "kr_close",
    "media_id": "18127796317881131",
@@ -260,7 +245,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-13",
    "kind": "theme",
    "media_id": "17945498982093944",
@@ -275,7 +260,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-13",
    "kind": "theme",
    "media_id": "18353228842266028",
@@ -291,7 +276,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-16",
    "kind": "us_brief",
    "media_id": "18080368907440002",
@@ -306,7 +291,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-16",
    "kind": "kr_close",
    "media_id": "18116189905871786",
@@ -321,7 +306,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-16",
    "kind": "trade_log",
    "media_id": "17912690922586968",
@@ -336,7 +321,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-16",
    "kind": "trade_log",
    "media_id": "18010951358784059",
@@ -352,7 +337,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-17",
    "kind": "us_brief",
    "media_id": "17956201578306172",
@@ -367,7 +352,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-17",
    "kind": "lesson",
    "media_id": "18148099126504445",
@@ -382,7 +367,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-18",
    "kind": "us_brief",
    "media_id": "17908054773350441",
@@ -397,7 +382,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-18",
    "kind": "lesson",
    "media_id": "17968444164204669",
@@ -412,7 +397,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-19",
    "kind": "us_brief",
    "media_id": "18140452732729977",
@@ -427,7 +412,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-19",
    "kind": "promo",
    "media_id": "17917524888507859",
@@ -442,7 +427,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-19",
    "kind": "promo",
    "media_id": "18166361611494152",
@@ -458,7 +443,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-20",
    "kind": "us_brief",
    "media_id": "18096382790690454",
@@ -473,7 +458,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-20",
    "kind": "kr_close",
    "media_id": "18080540465465804",
@@ -488,7 +473,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-20",
    "kind": "lesson",
    "media_id": "17992200375084340",
@@ -503,7 +488,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-21",
    "kind": "promo",
    "media_id": "18130963450633178",
@@ -518,7 +503,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-21",
    "kind": "promo",
    "media_id": "18018641771752228",
@@ -534,7 +519,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-22",
    "kind": "lesson",
    "media_id": "18097995857259127",
@@ -544,12 +529,12 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 22
+    "views": 23
    },
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-22",
    "kind": "lesson",
    "media_id": "18080249942729875",
@@ -565,7 +550,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-23",
    "kind": "us_brief",
    "media_id": "17871799653659827",
@@ -580,7 +565,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-23",
    "kind": "kr_close",
    "media_id": "18122205053065878",
@@ -595,7 +580,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-23",
    "kind": "trade_log",
    "media_id": "18171844237480787",
@@ -610,7 +595,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-23",
    "kind": "trade_log",
    "media_id": "18108226202633349",
@@ -626,7 +611,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-24",
    "kind": "us_brief",
    "media_id": "18097974266662477",
@@ -641,7 +626,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-24",
    "kind": "kr_close",
    "media_id": "18139587250656503",
@@ -656,7 +641,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-24",
    "kind": "trade_log",
    "media_id": "18137416592490712",
@@ -671,7 +656,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-24",
    "kind": "trade_log",
    "media_id": "18113546957191164",
@@ -687,7 +672,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-25",
    "kind": "us_brief",
    "media_id": "18116278796612356",
@@ -702,7 +687,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-25",
    "kind": "kr_close",
    "media_id": "18417942295094152",
@@ -717,7 +702,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-25",
    "kind": "trade_log",
    "media_id": "18031277300877116",
@@ -732,7 +717,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-25",
    "kind": "trade_log",
    "media_id": "18107406812023448",
@@ -748,7 +733,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-26",
    "kind": "us_brief",
    "media_id": "18139942732640583",
@@ -763,7 +748,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-26",
    "kind": "kr_close",
    "media_id": "18113190125239979",
@@ -773,12 +758,12 @@
     "replies": 1,
     "reposts": 0,
     "shares": 0,
-    "views": 33
+    "views": 34
    },
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-26",
    "kind": "trade_log",
    "media_id": "18104881388562269",
@@ -793,7 +778,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-26",
    "kind": "trade_log",
    "media_id": "18031864553986286",
@@ -809,7 +794,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-27",
    "kind": "us_brief",
    "media_id": "17962319547057258",
@@ -824,7 +809,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-27",
    "kind": "lesson",
    "media_id": "18023015048736124",
@@ -839,7 +824,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-27",
    "kind": "kr_close",
    "media_id": "17883605349553306",
@@ -854,7 +839,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-28",
    "kind": "lesson",
    "media_id": "18107968292372843",
@@ -869,7 +854,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-28",
    "kind": "lesson",
    "media_id": "18126294256944175",
@@ -885,7 +870,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-29",
    "kind": "lesson",
    "media_id": "17998115394057739",
@@ -900,7 +885,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-29",
    "kind": "lesson",
    "media_id": "18165507508455070",
@@ -916,7 +901,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-30",
    "kind": "us_brief",
    "media_id": "18026392538940689",
@@ -931,7 +916,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-30",
    "kind": "kr_close",
    "media_id": "18123980497815272",
@@ -941,12 +926,12 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 18
+    "views": 19
    },
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-30",
    "kind": "lesson",
    "media_id": "17897323218617181",
@@ -961,7 +946,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-11-30",
    "kind": "lesson",
    "media_id": "18660382123051774",
@@ -977,7 +962,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-01",
    "kind": "us_brief",
    "media_id": "18000053193102464",
@@ -992,7 +977,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-01",
    "kind": "kr_close",
    "media_id": "18130883801313131",
@@ -1007,7 +992,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-01",
    "kind": "lesson",
    "media_id": "18103426718451365",
@@ -1022,7 +1007,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-01",
    "kind": "lesson",
    "media_id": "18130956671316106",
@@ -1038,7 +1023,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-02",
    "kind": "us_brief",
    "media_id": "17894831328455858",
@@ -1053,7 +1038,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-02",
    "kind": "kr_close",
    "media_id": "17991689705878649",
@@ -1063,12 +1048,12 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 5
+    "views": 6
    },
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-02",
    "kind": "lesson",
    "media_id": "18117560243155351",
@@ -1083,7 +1068,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-02",
    "kind": "lesson",
    "media_id": "18100358468697748",
@@ -1099,7 +1084,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-03",
    "kind": "us_brief",
    "media_id": "17921006352264385",
@@ -1114,7 +1099,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-03",
    "kind": "kr_close",
    "media_id": "18461369632193841",
@@ -1124,12 +1109,12 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 15
+    "views": 17
    },
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-03",
    "kind": "lesson",
    "media_id": "18125225168287393",
@@ -1144,7 +1129,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-03",
    "kind": "lesson",
    "media_id": "18117657767596448",
@@ -1160,7 +1145,7 @@
    "platform": "instagram"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-04",
    "kind": "us_brief",
    "media_id": "18121609030795406",
@@ -1175,7 +1160,7 @@
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-04",
    "kind": "kr_close",
    "media_id": "18224239120346500",
@@ -1185,12 +1170,12 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 11
+    "views": 12
    },
    "platform": "threads"
   },
   {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "date": "2026-12-04",
    "kind": "lesson",
    "media_id": "18142054039735460",
@@ -1203,7 +1188,22 @@
     "views": 1
    },
    "platform": "threads"
+  },
+  {
+   "checked": "2026-12-06",
+   "date": "2026-12-05",
+   "kind": "lesson",
+   "media_id": "18156005959553698",
+   "metrics": {
+    "likes": 0,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0,
+    "views": 0
+   },
+   "platform": "threads"
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
