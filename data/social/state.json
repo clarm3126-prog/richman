@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-10",
-   "ig_id": "18139344778630402",
-   "images": [
-    "assets/cards/2026-11-10-theme.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "theme",
-   "source": "auto",
-   "threads_id": "17885787516629044"
-  },
-  {
    "date": "2026-11-11",
    "kind": "us_brief",
    "source": "brief",
@@ -453,6 +442,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18149784316590006"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "guide",
+   "source": "manual",
+   "threads_id": "18064011767555164"
   }
  ],
  "queue_done": [
@@ -483,6 +478,7 @@
   "e73a1793d843",
   "77be9bbf4327",
   "935d42730db9",
-  "8e1a0b158c33"
+  "8e1a0b158c33",
+  "f93ee6f471af"
  ]
 }
