@@ -2,52 +2,6 @@
  "posts": [
   {
    "checked": "2026-12-07",
-   "date": "2026-11-09",
-   "kind": "momentum",
-   "media_id": "18143837173717596",
-   "metrics": {
-    "likes": 0,
-    "quotes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "shares": 0,
-    "views": 10
-   },
-   "platform": "threads"
-  },
-  {
-   "checked": "2026-12-07",
-   "date": "2026-11-09",
-   "kind": "momentum",
-   "media_id": "18155709025528059",
-   "metrics": {
-    "comments": 0,
-    "likes": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "views": 0
-   },
-   "platform": "instagram"
-  },
-  {
-   "checked": "2026-12-07",
-   "date": "2026-11-10",
-   "kind": "us_brief",
-   "media_id": "17973279114196492",
-   "metrics": {
-    "likes": 0,
-    "quotes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "shares": 0,
-    "views": 6
-   },
-   "platform": "threads"
-  },
-  {
-   "checked": "2026-12-07",
    "date": "2026-11-10",
    "kind": "theme",
    "media_id": "17885787516629044",
@@ -1200,7 +1154,37 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 9
+    "views": 10
+   },
+   "platform": "threads"
+  },
+  {
+   "checked": "2026-12-07",
+   "date": "2026-12-07",
+   "kind": "us_brief",
+   "media_id": "18101995826535176",
+   "metrics": {
+    "likes": 0,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0,
+    "views": 6
+   },
+   "platform": "threads"
+  },
+  {
+   "checked": "2026-12-07",
+   "date": "2026-12-07",
+   "kind": "kr_close",
+   "media_id": "18149784316590006",
+   "metrics": {
+    "likes": 0,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0,
+    "views": 0
    },
    "platform": "threads"
   }
