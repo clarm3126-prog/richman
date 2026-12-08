@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-11",
-   "ig_id": "18134904655745893",
-   "images": [
-    "assets/cards/2026-11-11-screener.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "screener",
-   "source": "auto",
-   "threads_id": "17911924377665833"
-  },
-  {
    "date": "2026-11-12",
    "kind": "us_brief",
    "source": "brief",
@@ -448,6 +437,17 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18148316806608950"
+  },
+  {
+   "date": "2026-12-08",
+   "ig_id": "18124257500054937",
+   "images": [
+    "assets/cards/telegram-guide.jpg",
+    "assets/cards/about.jpg"
+   ],
+   "kind": "guide",
+   "source": "manual",
+   "threads_id": "18104264648404853"
   }
  ],
  "queue_done": [
@@ -479,6 +479,7 @@
   "77be9bbf4327",
   "935d42730db9",
   "8e1a0b158c33",
-  "f93ee6f471af"
+  "f93ee6f471af",
+  "dee3de74b7ed"
  ]
 }
