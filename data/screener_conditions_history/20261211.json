@@ -1,0 +1,1 @@
+{"trading_day":"20261211","fields":["tt","s60","ttn","sc"],"tt_keys":["price_above_ma50","price_above_ma150","price_above_ma200","ma50_above_ma150","ma150_above_ma200","ma200_uptrend","within_25pct_of_52w_high","above_25pct_from_52w_low","rs_rating_70plus"],"shadow_keys":["_shadow_price_above_ma60","_shadow_ma60_above_ma150"],"stocks":{}}
