@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-16",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "18116189905871786"
-  },
-  {
-   "date": "2026-11-16",
    "ig_id": "18010951358784059",
    "images": [
     "assets/cards/trade-taesung.jpg",
@@ -443,6 +437,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18456026458122007"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "lesson",
+   "source": "manual",
+   "threads_id": "18131260888681235"
   }
  ],
  "queue_done": [
@@ -477,6 +477,7 @@
   "f93ee6f471af",
   "dee3de74b7ed",
   "65594cd126da",
-  "f6dd6313f88e"
+  "f6dd6313f88e",
+  "a45950c9889b"
  ]
 }
