@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-18",
-   "kind": "us_brief",
-   "source": "brief",
-   "threads_id": "17908054773350441"
-  },
-  {
-   "date": "2026-11-18",
    "kind": "lesson",
    "source": "manual",
    "threads_id": "17968444164204669"
@@ -438,6 +432,12 @@
    "kind": "us_brief",
    "source": "brief",
    "threads_id": "17974065398966129"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "lesson",
+   "source": "manual",
+   "threads_id": "18108902516645862"
   }
  ],
  "queue_done": [
@@ -475,6 +475,7 @@
   "f6dd6313f88e",
   "a45950c9889b",
   "d4d23c038035",
-  "77f21fcd7ec7"
+  "77f21fcd7ec7",
+  "803a6052039c"
  ]
 }
