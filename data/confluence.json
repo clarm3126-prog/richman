@@ -1,1 +1,1 @@
-{"updated":"2026-12-12 11:29:15 KST","trading_day":"20261211","triple":[],"double":[{"code":"003490","name":"대한항공","market":"KOSPI","price":32100,"change":0.94,"hits":["mv","mm"],"mv":{"cat":"엄격","score":60.0},"mm":{"cat":"사전","score":25},"oneil":null}]}
+{"updated":"2026-12-15 14:09:09 KST","trading_day":"20261215","triple":[],"double":[{"code":"411080","name":"샌즈랩","market":"KOSDAQ","price":9230,"change":-8.25,"hits":["mm","on"],"mv":null,"mm":{"cat":"강세","score":50},"oneil":{"vol_ratio":5.5}}]}
