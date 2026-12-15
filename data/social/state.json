@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-19",
-   "ig_id": "18166361611494152",
-   "images": [
-    "assets/cards/promo-list.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "promo",
-   "source": "manual",
-   "threads_id": "17917524888507859"
-  },
-  {
    "date": "2026-11-20",
    "kind": "us_brief",
    "source": "brief",
@@ -438,6 +427,17 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18205151563389575"
+  },
+  {
+   "date": "2026-12-15",
+   "ig_id": "18068843804796234",
+   "images": [
+    "assets/cards/about.jpg",
+    "assets/cards/promo-what.jpg"
+   ],
+   "kind": "lesson",
+   "source": "manual",
+   "threads_id": "18613727542065842"
   }
  ],
  "queue_done": [
@@ -476,6 +476,7 @@
   "a45950c9889b",
   "d4d23c038035",
   "77f21fcd7ec7",
-  "803a6052039c"
+  "803a6052039c",
+  "ada5a8162d83"
  ]
 }
