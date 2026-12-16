@@ -1,12 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-20",
-   "kind": "lesson",
-   "source": "manual",
-   "threads_id": "17992200375084340"
-  },
-  {
    "date": "2026-11-21",
    "ig_id": "18018641771752228",
    "images": [
@@ -438,6 +432,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18424986268082974"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "lesson",
+   "source": "manual",
+   "threads_id": "18046597565846243"
   }
  ],
  "queue_done": [
@@ -477,6 +477,7 @@
   "d4d23c038035",
   "77f21fcd7ec7",
   "803a6052039c",
-  "ada5a8162d83"
+  "ada5a8162d83",
+  "678e4c705b6d"
  ]
 }
