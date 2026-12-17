@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-23",
-   "kind": "us_brief",
-   "source": "brief",
-   "threads_id": "17871799653659827"
-  },
-  {
-   "date": "2026-11-23",
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18122205053065878"
@@ -428,6 +422,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18124554535753824"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "17972159316239336"
   }
  ],
  "queue_done": [
