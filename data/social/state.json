@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-23",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "18122205053065878"
-  },
-  {
-   "date": "2026-11-23",
    "ig_id": "18108226202633349",
    "images": [
     "assets/cards/blog-soslab.jpg",
@@ -428,6 +422,12 @@
    "kind": "us_brief",
    "source": "brief",
    "threads_id": "17972159316239336"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "kr_close",
+   "source": "brief",
+   "threads_id": "17963943894267183"
   }
  ],
  "queue_done": [
