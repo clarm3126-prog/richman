@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-23",
-   "ig_id": "18108226202633349",
-   "images": [
-    "assets/cards/blog-soslab.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "trade_log",
-   "source": "manual",
-   "threads_id": "18171844237480787"
-  },
-  {
    "date": "2026-11-24",
    "kind": "us_brief",
    "source": "brief",
@@ -428,6 +417,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "17963943894267183"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18026456306731084"
   }
  ],
  "queue_done": [
