@@ -2,37 +2,6 @@
  "posts": [
   {
    "checked": "2026-12-21",
-   "date": "2026-11-23",
-   "kind": "trade_log",
-   "media_id": "18171844237480787",
-   "metrics": {
-    "likes": 0,
-    "quotes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "shares": 0,
-    "views": 10
-   },
-   "platform": "threads"
-  },
-  {
-   "checked": "2026-12-21",
-   "date": "2026-11-23",
-   "kind": "trade_log",
-   "media_id": "18108226202633349",
-   "metrics": {
-    "comments": 0,
-    "likes": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "views": 0
-   },
-   "platform": "instagram"
-  },
-  {
-   "checked": "2026-12-21",
    "date": "2026-11-24",
    "kind": "us_brief",
    "media_id": "18097974266662477",
@@ -908,7 +877,7 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0,
-    "views": 11
+    "views": 17
    },
    "platform": "threads"
   },
@@ -1105,6 +1074,21 @@
     "reposts": 0,
     "shares": 0,
     "views": 16
+   },
+   "platform": "threads"
+  },
+  {
+   "checked": "2026-12-21",
+   "date": "2026-12-21",
+   "kind": "us_brief",
+   "media_id": "18026456306731084",
+   "metrics": {
+    "likes": 0,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0,
+    "views": 3
    },
    "platform": "threads"
   }
