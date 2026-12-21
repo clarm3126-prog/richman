@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-24",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "18139587250656503"
-  },
-  {
-   "date": "2026-11-24",
    "ig_id": "18113546957191164",
    "images": [
     "assets/cards/blog-ligachem.jpg",
@@ -423,6 +417,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18129014033514635"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18152884699565264"
   }
  ],
  "queue_done": [
