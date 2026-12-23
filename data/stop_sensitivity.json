@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-22 03:54:33 KST",
+  "updated": "2026-12-24 01:37:20 KST",
   "category": "minervini_strong",
   "days_forward": 30,
   "trailing": "+20% MA20 · +50% MA50 (손절선만 바꾼다)",
   "period": {
     "first_entry": "20260511",
-    "last_entry": "20261104",
-    "entry_days": 112,
+    "last_entry": "20261106",
+    "entry_days": 114,
     "codes": 118,
     "index": {
       "from": "20260511",
-      "to": "20261216",
-      "change_pct": -35.6,
+      "to": "20261218",
+      "change_pct": -34.2,
       "high": 9114.55,
       "low": 4697.51,
       "max_drawdown_pct": -48.5
@@ -21,60 +21,60 @@
     {
       "stop_pct": -5,
       "label": "-5%",
-      "count": 1931,
-      "avg_return": -5.39,
-      "median_return": -6.87,
-      "win_rate": 13.6,
+      "count": 1962,
+      "avg_return": -5.12,
+      "median_return": -6.84,
+      "win_rate": 14.0,
       "min_return": -23.17,
-      "stopped_out_pct": 83.5
+      "stopped_out_pct": 83.2
     },
     {
       "stop_pct": -7,
       "label": "-7%",
-      "count": 1931,
-      "avg_return": -6.11,
-      "median_return": -8.57,
-      "win_rate": 15.8,
+      "count": 1962,
+      "avg_return": -5.79,
+      "median_return": -8.56,
+      "win_rate": 16.4,
       "min_return": -24.18,
-      "stopped_out_pct": 80.1
+      "stopped_out_pct": 79.6
     },
     {
       "stop_pct": -10,
       "label": "-10%",
-      "count": 1931,
-      "avg_return": -7.12,
-      "median_return": -11.39,
-      "win_rate": 19.2,
+      "count": 1962,
+      "avg_return": -6.76,
+      "median_return": -11.36,
+      "win_rate": 19.8,
       "min_return": -27.41,
-      "stopped_out_pct": 74.2
+      "stopped_out_pct": 73.6
     },
     {
       "stop_pct": -12,
       "label": "-12%",
-      "count": 1931,
-      "avg_return": -7.67,
-      "median_return": -13.09,
-      "win_rate": 21.1,
+      "count": 1962,
+      "avg_return": -7.25,
+      "median_return": -13.06,
+      "win_rate": 21.9,
       "min_return": -28.87,
-      "stopped_out_pct": 69.8
+      "stopped_out_pct": 69.2
     },
     {
       "stop_pct": -15,
       "label": "-15%",
-      "count": 1931,
-      "avg_return": -8.14,
-      "median_return": -15.77,
-      "win_rate": 23.8,
+      "count": 1962,
+      "avg_return": -7.7,
+      "median_return": -15.72,
+      "win_rate": 24.5,
       "min_return": -32.16,
-      "stopped_out_pct": 62.4
+      "stopped_out_pct": 61.7
     },
     {
       "stop_pct": null,
       "label": "안 걸면",
-      "count": 1931,
-      "avg_return": -10.74,
-      "median_return": -11.63,
-      "win_rate": 29.6,
+      "count": 1962,
+      "avg_return": -10.21,
+      "median_return": -11.25,
+      "win_rate": 30.4,
       "min_return": -61.16,
       "stopped_out_pct": 0.0
     }
