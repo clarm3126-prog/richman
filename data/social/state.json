@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-25",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "18417942295094152"
-  },
-  {
-   "date": "2026-11-25",
    "ig_id": "18107406812023448",
    "images": [
     "assets/cards/blog-daewon.jpg",
@@ -418,6 +412,12 @@
    "kind": "us_brief",
    "source": "brief",
    "threads_id": "17888038356534933"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "kr_close",
+   "source": "brief",
+   "threads_id": "18064501031803257"
   }
  ],
  "queue_done": [
