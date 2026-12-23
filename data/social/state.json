@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-25",
-   "ig_id": "18107406812023448",
-   "images": [
-    "assets/cards/blog-daewon.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "trade_log",
-   "source": "manual",
-   "threads_id": "18031277300877116"
-  },
-  {
    "date": "2026-11-26",
    "kind": "us_brief",
    "source": "brief",
@@ -418,6 +407,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18064501031803257"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18235964548336744"
   }
  ],
  "queue_done": [
