@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-26",
-   "kind": "kr_close",
-   "source": "brief",
-   "threads_id": "18113190125239979"
-  },
-  {
-   "date": "2026-11-26",
    "ig_id": "18031864553986286",
    "images": [
     "assets/cards/blog-pskholdings.jpg",
@@ -413,6 +407,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18158035873538785"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18002187521995040"
   }
  ],
  "queue_done": [
