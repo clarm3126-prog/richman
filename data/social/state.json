@@ -2,12 +2,6 @@
  "posts": [
   {
    "date": "2026-11-27",
-   "kind": "us_brief",
-   "source": "brief",
-   "threads_id": "17962319547057258"
-  },
-  {
-   "date": "2026-11-27",
    "images": [
     "assets/cards/blog-principles.jpg",
     "assets/cards/about.jpg"
@@ -408,6 +402,12 @@
    "kind": "us_brief",
    "source": "brief",
    "threads_id": "18114311531217650"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "kr_close",
+   "source": "brief",
+   "threads_id": "18160785943526437"
   }
  ],
  "queue_done": [
