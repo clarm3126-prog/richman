@@ -2,16 +2,6 @@
  "posts": [
   {
    "date": "2026-11-27",
-   "images": [
-    "assets/cards/blog-principles.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "lesson",
-   "source": "manual",
-   "threads_id": "18023015048736124"
-  },
-  {
-   "date": "2026-11-27",
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "17883605349553306"
@@ -408,6 +398,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18160785943526437"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18152608417604260"
   }
  ],
  "queue_done": [
