@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-28",
-   "ig_id": "18126294256944175",
-   "images": [
-    "assets/cards/minervini-vs-momentum.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "lesson",
-   "source": "manual",
-   "threads_id": "18107968292372843"
-  },
-  {
    "date": "2026-11-29",
    "ig_id": "18165507508455070",
    "images": [
@@ -404,6 +393,12 @@
    "kind": "kr_close",
    "source": "brief",
    "threads_id": "18148790326625943"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "us_brief",
+   "source": "brief",
+   "threads_id": "18364664962171287"
   }
  ],
  "queue_done": [
