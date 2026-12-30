@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-11-29",
-   "ig_id": "18165507508455070",
-   "images": [
-    "assets/cards/tab-minervini.jpg",
-    "assets/cards/about.jpg"
-   ],
-   "kind": "lesson",
-   "source": "manual",
-   "threads_id": "17998115394057739"
-  },
-  {
    "date": "2026-11-30",
    "kind": "us_brief",
    "source": "brief",
@@ -399,6 +388,12 @@
    "kind": "us_brief",
    "source": "brief",
    "threads_id": "18364664962171287"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "kr_close",
+   "source": "brief",
+   "threads_id": "17995989519095403"
   }
  ],
  "queue_done": [
